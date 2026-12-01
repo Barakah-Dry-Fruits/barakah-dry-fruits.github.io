@@ -504,6 +504,12 @@ const PRODUCTS = [
     ingredients: "100% খেজুরের রস থেকে তৈরি পাটালি গুড়" },
 ];
 
+// Categories switched off for now: the category and all its products are hidden everywhere.
+// Delete a slug from this list to bring that category back.
+const HIDDEN_CATEGORIES = ["tea-coffee"];
+for (let i = CATEGORIES.length - 1; i >= 0; i--) if (HIDDEN_CATEGORIES.includes(CATEGORIES[i].slug)) CATEGORIES.splice(i, 1);
+for (let i = PRODUCTS.length - 1; i >= 0; i--) if (HIDDEN_CATEGORIES.includes(PRODUCTS[i].cat)) PRODUCTS.splice(i, 1);
+
 // Extra spellings people type when searching, mostly Bangla written in English letters.
 // Keyed by category slug or product slug.
 const SEARCH_ALIASES = {
