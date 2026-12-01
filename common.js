@@ -8,7 +8,7 @@ const tk = n => "৳" + n.toLocaleString("en-US");
 const photo = (src, alt = "", eager) => `<img src="${src}" alt="${esc(alt)}"${eager ? "" : ` loading="lazy"`} decoding="async">`;
 const params = new URLSearchParams(location.search);
 
-const CONTACT = { phone: "01869-018907", tel: "+8801869018907", whatsapp: "8801869018907", email: "israfilsupol836@gmail.com" };
+const CONTACT = { phone: "01866-682389", tel: "+8801866682389", whatsapp: "8801866682389", email: "israfilsupol836@gmail.com" };
 // social media links: paste the full page address; an empty "" hides that icon
 const SOCIAL = { facebook: "", tiktok: "", instagram: "", youtube: "" };
 
