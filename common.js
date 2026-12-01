@@ -10,7 +10,7 @@ const params = new URLSearchParams(location.search);
 
 const CONTACT = { phone: "01866-682389", tel: "+8801866682389", whatsapp: "8801866682389", email: "israfilsupol836@gmail.com" };
 // social media links: paste the full page address; an empty "" hides that icon
-const SOCIAL = { facebook: "", tiktok: "", instagram: "", youtube: "" };
+const SOCIAL = { facebook: "https://www.facebook.com/profile.php?id=61594229065029", tiktok: "", instagram: "", youtube: "" };
 
 const catBySlug = slug => CATEGORIES.find(c => c.slug === slug);
 const productBySlug = slug => PRODUCTS.find(p => p.slug === slug);
