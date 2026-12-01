@@ -12,6 +12,12 @@ const ORDER_EMAIL = "israfilsupol836@gmail.com";
 // Web3Forms (main email service): paste the access key from web3forms.com here.
 // When set, orders go through Web3Forms first; FormSubmit is only the backup.
 const WEB3FORMS_KEY = "";
+// WhatsApp number that receives every confirmed order (also used by the order WhatsApp buttons).
+const ORDER_WHATSAPP = "8801866682389";
+// Automatic WhatsApp alert through CallMeBot (free). On the phone with ORDER_WHATSAPP, save the
+// CallMeBot number from callmebot.com/blog/free-api-whatsapp-messages, send it
+// "I allow callmebot to send me messages", and paste the API key it replies with here.
+const CALLMEBOT_KEY = "";
 
 // ---------- Which items are being checked out ----------
 // ?buy=<productId:variantIndex>&qty=n  -> Buy Now: only that item, cart untouched
@@ -140,6 +146,23 @@ async function sendToEmail(o) {
   return false;
 }
 
+// Sends the order to the shop's WhatsApp through CallMeBot. no-cors: the reply can't be read,
+// so this is fire-and-forget and never blocks the order.
+async function sendToWhatsApp(o) {
+  if (!CALLMEBOT_KEY || !ORDER_WHATSAPP) return false;
+  const url = `https://api.callmebot.com/whatsapp.php?phone=${ORDER_WHATSAPP}&apikey=${encodeURIComponent(CALLMEBOT_KEY)}&text=${encodeURIComponent(orderMessage(o))}`;
+  const ctrl = new AbortController();
+  const t = setTimeout(() => ctrl.abort(), 15000);
+  try {
+    await fetch(url, { mode: "no-cors", signal: ctrl.signal });
+    return true;
+  } catch (err) {
+    return false;
+  } finally {
+    clearTimeout(t);
+  }
+}
+
 async function submit(e) {
   e.preventDefault();
   const btn = $("#coSubmit");
@@ -182,8 +205,8 @@ async function submit(e) {
   // send to the shop's Google Sheet; on a network failure the customer can still send it by WhatsApp
   btn.disabled = true;
   btn.textContent = "Placing order…";
-  const [toSheet, toEmail] = await Promise.all([sendToSheet(order), sendToEmail(order)]);
-  const sent = toSheet || toEmail;
+  const [toSheet, toEmail, toWhatsApp] = await Promise.all([sendToSheet(order), sendToEmail(order), sendToWhatsApp(order)]);
+  const sent = toSheet || toEmail || toWhatsApp;
   if (!directMode) { cart.clear(); renderCart(); }
 
   showThanks(order, sent || (!ORDER_SHEET_URL && !ORDER_EMAIL));
@@ -201,7 +224,7 @@ function orderMessage(o) {
 
 function showThanks(o, delivered = true) {
   window.scrollTo(0, 0);
-  const wa = `https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent(orderMessage(o))}`;
+  const wa = `https://wa.me/${ORDER_WHATSAPP || CONTACT.whatsapp}?text=${encodeURIComponent(orderMessage(o))}`;
   const receipt = `
       <div class="co-card co-receipt">
         ${o.items.map(i => `<div><span>${esc(i.name)} <small>(${esc(i.size)}) × ${bnNum(i.qty)}</small></span><b>${tk(i.price * i.qty)}</b></div>`).join("")}
