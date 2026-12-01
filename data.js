@@ -3,7 +3,7 @@
 const CATEGORIES = [
   { slug: "honey", icon: "images/icon-honey.jpg", name: "Honey", bn: "মধু", img: "images/cat-honey.jpg", banner: "images/ai-hero-honey.jpg" },
   { slug: "dates", icon: "images/icon-dates.jpg", name: "Dates", bn: "খেজুর", img: "images/cat-dates.jpg", banner: "images/ai-hero-dates.jpg" },
-  { slug: "date-molasses", icon: "images/icon-gur.jpg", name: "Date Molasses", bn: "খেজুরের গুড়", img: "images/icon-gur.jpg", banner: "images/hero-golden.jpg" },
+  { slug: "date-molasses", icon: "images/icon-gur-art.jpg", name: "Date Molasses", bn: "খেজুরের গুড়", img: "images/icon-gur.jpg", banner: "images/hero-golden.jpg" },
   { slug: "nuts-seeds", icon: "images/icon-nuts-seeds.jpg", name: "Nuts & Seeds", bn: "বাদাম ও বীজ", img: "images/cat-nuts.jpg", banner: "images/ai-promo-nuts.jpg" },
   { slug: "oil-ghee", icon: "images/icon-oil-ghee.jpg", name: "Oil & Ghee", bn: "তেল ও ঘি", img: "images/icon-oil-ghee.jpg", banner: "images/hero-golden.jpg" },
   { slug: "oats-drinks", icon: "images/icon-oats-drinks.jpg", name: "Oats & Milks", bn: "ওটস ও দুধ", img: "images/icon-oats-drinks.jpg", banner: "images/hero-golden.jpg" },
