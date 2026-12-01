@@ -19,8 +19,8 @@ const ORDER_WHATSAPP = "8801866682389";
 // "I allow callmebot to send me messages", and paste the API key it replies with here.
 const CALLMEBOT_KEY = "";
 // Telegram order alerts (free): bot token from @BotFather and the shop's chat id.
-const TELEGRAM_TOKEN = "";
-const TELEGRAM_CHAT_ID = "";
+const TELEGRAM_TOKEN = "9027279056:AAEQPieHy-ROB8pektCcpKi3jtn6M_7COKE";
+const TELEGRAM_CHAT_ID = "1648808680";
 
 // ---------- Which items are being checked out ----------
 // ?buy=<productId:variantIndex>&qty=n  -> Buy Now: only that item, cart untouched
