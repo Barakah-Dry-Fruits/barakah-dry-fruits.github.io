@@ -3,6 +3,7 @@
 const CATEGORIES = [
   { slug: "honey", icon: "images/icon-honey.jpg", name: "Honey", bn: "মধু", img: "images/cat-honey.jpg", banner: "images/ai-hero-honey.jpg" },
   { slug: "dates", icon: "images/icon-dates.jpg", name: "Dates", bn: "খেজুর", img: "images/cat-dates.jpg", banner: "images/ai-hero-dates.jpg" },
+  { slug: "date-molasses", icon: "images/icon-date-molasses.jpg", name: "Date Molasses", bn: "খেজুরের গুড়", img: "images/icon-date-molasses.jpg", banner: "images/hero-golden.jpg" },
   { slug: "nuts-seeds", icon: "images/icon-nuts-seeds.jpg", name: "Nuts & Seeds", bn: "বাদাম ও বীজ", img: "images/cat-nuts.jpg", banner: "images/ai-promo-nuts.jpg" },
   { slug: "oil-ghee", icon: "images/icon-oil-ghee.jpg", name: "Oil & Ghee", bn: "তেল ও ঘি", img: "images/icon-oil-ghee.jpg", banner: "images/hero-golden.jpg" },
   { slug: "oats-drinks", icon: "images/icon-oats-drinks.jpg", name: "Oats & Milks", bn: "ওটস ও দুধ", img: "images/icon-oats-drinks.jpg", banner: "images/hero-golden.jpg" },
@@ -22,6 +23,11 @@ const CATEGORY_COPY = {
     benefits: ["তাৎক্ষণিক প্রাকৃতিক শক্তি যোগায়", "আয়রন ও আঁশ সমৃদ্ধ, রক্তস্বল্পতা কমায়", "হজমে সহায়তা করে ও কোষ্ঠকাঠিন্য দূর করে", "হৃদযন্ত্র ও হাড় সুস্থ রাখে"],
     usage: ["ইফতার বা সকালের নাস্তায় 3-5টি খেজুর খান", "দুধ বা স্মুদির সাথে ব্লেন্ড করে পান করুন", "বায়ুরোধী পাত্রে ঠান্ডা ও শুকনো জায়গায় রাখুন"],
     highlights: [["তাৎক্ষণিক", "শক্তি যোগায়"], ["আয়রন ও আঁশে", "ভরপুর"], ["হজমে", "সহায়ক"], ["সুন্নাহ সম্মত", "খাবার"]],
+  },
+  "date-molasses": {
+    benefits: ["চিনির প্রাকৃতিক ও স্বাস্থ্যকর বিকল্প", "আয়রন ও খনিজে সমৃদ্ধ, শরীরে শক্তি যোগায়", "হজমে সহায়তা করে", "শীতে শরীর গরম রাখে"],
+    usage: ["পিঠা, পায়েস, দুধ-ভাত ও মিষ্টান্নে ব্যবহার করুন", "চা বা দুধে চিনির বদলে মিশিয়ে নিন", "ঠান্ডা ও শুকনো জায়গায় বা ফ্রিজে সংরক্ষণ করুন"],
+    highlights: [["রাজশাহীর", "খাঁটি গুড়"], ["চিনির", "প্রাকৃতিক বিকল্প"], ["আয়রন ও", "খনিজে ভরপুর"], ["শীতের", "সেরা স্বাদ"]],
   },
   "nuts-seeds": {
     benefits: ["স্বাস্থ্যকর ফ্যাট ও প্রোটিনের চমৎকার উৎস", "মস্তিষ্কের কার্যক্ষমতা ও স্মৃতিশক্তি বাড়ায়", "হৃদযন্ত্র সুস্থ রাখে ও কোলেস্টেরল নিয়ন্ত্রণে সহায়তা করে", "দীর্ঘক্ষণ পেট ভরা রাখে, ওজন নিয়ন্ত্রণে সহায়ক"],
@@ -480,6 +486,22 @@ const PRODUCTS = [
     variants: [["5 L", 2800]],
     intro: "হালকা ও স্বাস্থ্যকর সূর্যমুখী তেল। ভিটামিন E সমৃদ্ধ, প্রতিদিনের রান্না, ভাজা ও বেকিংয়ের জন্য উপযুক্ত।",
     ingredients: "Sunar Sunflower Oil (Turkey)" },
+  { id: 105, slug: "date-molasses-combo", cat: "date-molasses", bn: "খেজুরের গুড় কম্বো (৩ কেজি)", name: "Date Molasses Combo (3 kg)", img: "images/p-date-molasses-combo.jpg", gallery: ["images/p-date-molasses-combo.jpg", "images/p-nolen-jhola-gur.jpg", "images/p-danadar-gur.jpg", "images/p-patali-gur.jpg"],
+    variants: [["3 kg", 1175, 1650]], featured: true,
+    intro: "রাজশাহীর খাঁটি খেজুরের গুড়ের কম্বো প্যাক: 1 কেজি নলেন ঝোলা গুড়, 1 কেজি দানাদার গুড় ও 1 কেজি পাটালি গুড়। মোট 3 কেজির পারিবারিক প্যাক, পিঠা, পায়েস ও দুধ-ভাতের জন্য আদর্শ। শীতে পুরো পরিবারের জন্য।",
+    ingredients: "1 কেজি নলেন ঝোলা গুড় + 1 কেজি খেজুরের দানাদার গুড় + 1 কেজি পাটালি গুড় (100% খেজুরের রস)" },
+  { id: 106, slug: "nolen-jhola-gur", cat: "date-molasses", bn: "নলেন ঝোলা গুড়", name: "Nolen Jhola Gur (Liquid Date Molasses)", img: "images/p-nolen-jhola-gur.jpg",
+    variants: [["1 kg", 450, 550]],
+    intro: "শীতের প্রথম খেজুরের রস থেকে তৈরি তরল নলেন ঝোলা গুড়। মিষ্টি ঘ্রাণ ও মোলায়েম স্বাদ, পিঠা ও রুটির সাথে খাওয়ার জন্য সেরা।",
+    ingredients: "100% খেজুরের রস থেকে তৈরি নলেন ঝোলা গুড়" },
+  { id: 107, slug: "danadar-gur", cat: "date-molasses", bn: "খেজুরের দানাদার গুড়", name: "Danadar Gur (Granular Date Molasses)", img: "images/p-danadar-gur.jpg",
+    variants: [["1 kg", 450, 550]],
+    intro: "দানা দানা খেজুরের দানাদার গুড়। পায়েস, দুধ-ভাত ও চায়ে চিনির প্রাকৃতিক বিকল্প হিসেবে দারুণ।",
+    ingredients: "100% খেজুরের রস থেকে তৈরি দানাদার গুড়" },
+  { id: 108, slug: "patali-gur", cat: "date-molasses", bn: "খেজুরের পাটালি গুড়", name: "Patali Gur (Date Jaggery Block)", img: "images/p-patali-gur.jpg",
+    variants: [["1 kg", 450, 550]],
+    intro: "ফয়েল প্যাকে জমাট খেজুরের পাটালি গুড়। সরাসরি খাওয়া, পিঠা ও মিষ্টান্ন তৈরির জন্য উপযুক্ত।",
+    ingredients: "100% খেজুরের রস থেকে তৈরি পাটালি গুড়" },
 ];
 
 // Extra spellings people type when searching, mostly Bangla written in English letters.
@@ -487,6 +509,11 @@ const PRODUCTS = [
 const SEARCH_ALIASES = {
   "honey": "modhu madhu moddhu modu honey",
   "dates": "khejur kejur khajur khejoor dates",
+  "date-molasses": "gur gud khejur gur khejurer gur jaggery molasses nolen patali jhola dana",
+  "date-molasses-combo": "gur combo kombo",
+  "nolen-jhola-gur": "nolen jhola gur liquid",
+  "danadar-gur": "dana danadar gur",
+  "patali-gur": "patali patali gur",
   "nuts-seeds": "badam bādam nuts seeds beej bij bichi shukno fol dry fruit kismis",
   "dry-food": "shukno sukno",
   "mix-food": "mix mixed",
