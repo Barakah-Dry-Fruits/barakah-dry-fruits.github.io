@@ -18,6 +18,9 @@ const ORDER_WHATSAPP = "8801866682389";
 // CallMeBot number from callmebot.com/blog/free-api-whatsapp-messages, send it
 // "I allow callmebot to send me messages", and paste the API key it replies with here.
 const CALLMEBOT_KEY = "";
+// Telegram order alerts (free): bot token from @BotFather and the shop's chat id.
+const TELEGRAM_TOKEN = "";
+const TELEGRAM_CHAT_ID = "";
 
 // ---------- Which items are being checked out ----------
 // ?buy=<productId:variantIndex>&qty=n  -> Buy Now: only that item, cart untouched
@@ -163,6 +166,25 @@ async function sendToWhatsApp(o) {
   }
 }
 
+// Sends the order to the shop's Telegram through its bot. Form-encoded POST keeps it a simple request.
+async function sendToTelegram(o) {
+  if (!TELEGRAM_TOKEN || !TELEGRAM_CHAT_ID) return false;
+  const body = new URLSearchParams({ chat_id: TELEGRAM_CHAT_ID, text: "🛒 " + orderMessage(o) });
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const ctrl = new AbortController();
+    const t = setTimeout(() => ctrl.abort(), 15000);
+    try {
+      await fetch(`https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage`, { method: "POST", mode: "no-cors", body, signal: ctrl.signal });
+      return true;
+    } catch (err) {
+      await new Promise(r => setTimeout(r, 1200));
+    } finally {
+      clearTimeout(t);
+    }
+  }
+  return false;
+}
+
 async function submit(e) {
   e.preventDefault();
   const btn = $("#coSubmit");
@@ -205,8 +227,8 @@ async function submit(e) {
   // send to the shop's Google Sheet; on a network failure the customer can still send it by WhatsApp
   btn.disabled = true;
   btn.textContent = "Placing order…";
-  const [toSheet, toEmail, toWhatsApp] = await Promise.all([sendToSheet(order), sendToEmail(order), sendToWhatsApp(order)]);
-  const sent = toSheet || toEmail || toWhatsApp;
+  const [toSheet, toEmail, toWhatsApp, toTelegram] = await Promise.all([sendToSheet(order), sendToEmail(order), sendToWhatsApp(order), sendToTelegram(order)]);
+  const sent = toSheet || toEmail || toWhatsApp || toTelegram;
   if (!directMode) { cart.clear(); renderCart(); }
 
   showThanks(order, sent || (!ORDER_SHEET_URL && !ORDER_EMAIL));
