@@ -1043,3 +1043,4 @@ img.sp-avatar { object-fit: cover; background: var(--gold-tint); }
   .hs-copy--top h2 { font-size: 6cqw; }
   .hs-copy--top .hs-tag { display: block; font-size: 2.9cqw; }
 }
+.hs-slide--dates .hs-feats { display: none; } /* keep the text clear of the palm trees in the photo */
