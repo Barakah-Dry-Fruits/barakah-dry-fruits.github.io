@@ -1048,9 +1048,9 @@ img.sp-avatar { object-fit: cover; background: var(--gold-tint); }
 .hs-slide--honey .hs-copy--left { right: 66%; }
 .hs-slide--honey::after { background: linear-gradient(90deg, rgba(40,18,2,.62) 0%, rgba(40,18,2,.38) 24%, rgba(40,18,2,0) 40%) !important; }
 @container (max-width: 560px) { .hs-slide--honey .hs-copy--left { right: 60%; } }
-/* nuts slide: light text over the green garden */
-.hs-slide--nuts .hs-copy--top { color: #fff8e6; }
-.hs-slide--nuts .hs-copy--top h2 { color: #fff8e6; text-shadow: 0 2px 4px rgba(20,40,5,.55), 0 0 2.4cqw rgba(20,50,5,.55); }
-.hs-slide--nuts .hs-copy--top .hs-eyebrow { color: #ffe7a0; text-shadow: 0 1px 3px rgba(20,40,5,.7); }
-.hs-slide--nuts .hs-copy--top .hs-tag { color: #fff8e6; text-shadow: 0 1px 3px rgba(20,40,5,.8); }
-.hs-slide--nuts::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 45%; z-index: 1; pointer-events: none; background: radial-gradient(ellipse 45% 100% at 50% 0%, rgba(25,50,8,.45), rgba(25,50,8,0) 75%); }
+/* nuts slide: dark green text, soft light glow behind it */
+.hs-slide--nuts .hs-copy--top { color: #0e240b; }
+.hs-slide--nuts .hs-copy--top h2 { color: #0e240b; text-shadow: 0 1px 0 rgba(255,255,235,.6), 0 0 2.4cqw rgba(255,255,225,.75); }
+.hs-slide--nuts .hs-copy--top .hs-eyebrow { color: #2f5a14; text-shadow: 0 0 1.2cqw rgba(255,255,225,.9); }
+.hs-slide--nuts .hs-copy--top .hs-tag { color: #0e240b; text-shadow: 0 0 1.2cqw rgba(255,255,225,.9); }
+.hs-slide--nuts::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 45%; z-index: 1; pointer-events: none; background: radial-gradient(ellipse 42% 100% at 50% 0%, rgba(255,252,225,.5), rgba(255,252,225,0) 75%); }
