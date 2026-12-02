@@ -501,7 +501,7 @@ const PRODUCTS = [
     variants: [["5 L", 2800]],
     intro: "হালকা ও স্বাস্থ্যকর সূর্যমুখী তেল। ভিটামিন E সমৃদ্ধ, প্রতিদিনের রান্না, ভাজা ও বেকিংয়ের জন্য উপযুক্ত।",
     ingredients: "Sunar Sunflower Oil (Turkey)" },
-  { id: 105, slug: "date-molasses-combo", cat: "date-molasses", bn: "খেজুরের গুড় কম্বো (৩ কেজি)", name: "Date Molasses Combo (3 kg)", img: "images/p-date-molasses-combo.jpg", gallery: ["images/p-date-molasses-combo.jpg", "images/gur/nolen-jhola-gur-main.jpg", "images/gur/danadar-gur-main.jpg", "images/p-patali-gur.jpg"],
+  { id: 105, slug: "date-molasses-combo", cat: "date-molasses", bn: "খেজুরের গুড় কম্বো (৩ কেজি)", name: "Date Molasses Combo (3 kg)", img: "images/gur/date-molasses-combo-main.jpg", gallery: ["images/gur/date-molasses-combo-main.jpg", "images/gur/nolen-jhola-gur-main.jpg", "images/gur/danadar-gur-main.jpg", "images/p-patali-gur.jpg"],
     variants: [["3 kg", 1175, 1650]], featured: true,
     intro: "রাজশাহীর খাঁটি খেজুরের গুড়ের কম্বো প্যাক: 1 কেজি খেজুরের ঝোলা গুড়, 1 কেজি দানাদার গুড় ও 1 কেজি পাটালি গুড়। মোট 3 কেজির পারিবারিক প্যাক, পিঠা, পায়েস ও দুধ-ভাতের জন্য আদর্শ। শীতে পুরো পরিবারের জন্য।",
     ingredients: "1 কেজি খেজুরের ঝোলা গুড় + 1 কেজি খেজুরের দানাদার গুড় + 1 কেজি পাটালি গুড় (100% খেজুরের রস)" },

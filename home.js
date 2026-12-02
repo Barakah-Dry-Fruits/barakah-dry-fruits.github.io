@@ -17,11 +17,17 @@ const MORE_PICKS = [
   "lipton-green-tea-pure", "cowhead-pure-milk", "golden-raisins", "oateo-instant-oats",
 ];
 
+// date molasses (khejur gur) pinned to the front: the three single products, then the 3 kg combo
+const PINNED = ["nolen-jhola-gur", "danadar-gur", "patali-gur", "date-molasses-combo"];
+
 function renderProducts() {
-  const list = PRODUCTS.filter(p => p.featured)
+  const pinned = PINNED.map(productBySlug).filter(Boolean);
+  const list = PRODUCTS.filter(p => p.featured && !PINNED.includes(p.slug))
     .sort((a, b) => FEATURED_ORDER.indexOf(a.cat) - FEATURED_ORDER.indexOf(b.cat));
-  const extra = MORE_PICKS.map(productBySlug).filter(p => p && !p.featured);
-  const shown = [...list.slice(0, limit), ...extra];
+  const extra = MORE_PICKS.map(productBySlug).filter(p => p && !p.featured && !PINNED.includes(p.slug));
+  // top up so the last row of 4 is full
+  const n = limit + (4 - (pinned.length + limit + extra.length) % 4) % 4;
+  const shown = [...pinned, ...list.slice(0, n), ...extra];
   $("#products").innerHTML = shown.length ? shown.map(productCard).join("")
     : `<p class="muted center" style="grid-column:1/-1">No products found.</p>`;
 }
