@@ -1054,3 +1054,8 @@ img.sp-avatar { object-fit: cover; background: var(--gold-tint); }
 .hs-slide--nuts .hs-copy--top .hs-eyebrow { color: #2f5a14; text-shadow: 0 0 1.2cqw rgba(255,255,225,.9); }
 .hs-slide--nuts .hs-copy--top .hs-tag { color: #0e240b; text-shadow: 0 0 1.2cqw rgba(255,255,225,.9); }
 .hs-slide--nuts::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 45%; z-index: 1; pointer-events: none; background: radial-gradient(ellipse 42% 100% at 50% 0%, rgba(255,252,225,.5), rgba(255,252,225,0) 75%); }
+/* gur slide (village photo): text stays left of the jar */
+.hs-slide--gur .hs-copy--left { right: 67%; left: 4%; }
+.hs-slide--gur::after { background: linear-gradient(90deg, rgba(28,14,4,.7) 0%, rgba(28,14,4,.45) 22%, rgba(28,14,4,0) 34%) !important; }
+@container (max-width: 560px) { .hs-slide--gur .hs-copy--left { right: 64%; left: 3%; } }
+@container (max-width: 560px) { .hs-slide--gur .hs-off { display: none; } }
