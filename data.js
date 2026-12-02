@@ -95,7 +95,7 @@ const PRODUCTS = [
     intro: "মদিনার বিখ্যাত আজওয়া খেজুর। নরম, সুস্বাদু ও পুষ্টিগুণে ভরপুর। রাসূল (সা.)-এর প্রিয় খেজুর হিসেবে পরিচিত।",
     ingredients: "100% প্রিমিয়াম আজওয়া খেজুর (মদিনা)" },
 
-  { id: 22, slug: "mariam-dates", cat: "dates", bn: "মরিয়ম প্রিমিয়াম খেজুর", name: "Mariam Premium Dates", img: "images/dates/mariam-dates-main.jpg",
+  { id: 22, slug: "mariam-dates", cat: "dates", bn: "মাবরুম মরিয়ম খেজুর", name: "Mabrum Moriyom Dates", img: "images/dates/mariam-dates-main.jpg",
     gallery: ["images/dates/mariam-dates-main.jpg", "images/dates/mariam-dates-2.jpg"],
     variants: [["500 g", 675],["1 kg", 1350]], featured: true,
     intro: "লম্বাটে গড়নের প্রিমিয়াম মরিয়ম খেজুর। নরম, রসালো ও হালকা মিষ্টি স্বাদের, যা প্রতিদিনের নাস্তা ও ইফতারের জন্য আদর্শ।",
@@ -549,7 +549,7 @@ const SEARCH_ALIASES = {
   "litchi-honey": "lichu lichi lychee",
   "honeycomb-honey": "chak chaker chaak mouchak moucak comb honeycomb",
   "ajwa-dates": "ajwa ajowa",
-  "mariam-dates": "mariam maryam moriom",
+  "mariam-dates": "mariam maryam moriom moriyom mabrum mabroom mabrook",
   "sukkari-mufattal-dates": "sukkari sukari mufattal",
   "safawi-dates": "safawi safawy safabi",
   "masruk-dates": "masruk masrook",
