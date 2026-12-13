@@ -515,10 +515,6 @@ const PRODUCTS = [
     variants: [["1 kg", 450]],
     intro: "দানা দানা খেজুরের দানাদার গুড়। পায়েস, দুধ-ভাত ও চায়ে চিনির প্রাকৃতিক বিকল্প হিসেবে দারুণ।",
     ingredients: "100% খেজুরের রস থেকে তৈরি দানাদার গুড়" },
-  { id: 108, slug: "patali-gur", cat: "date-molasses", bn: "খেজুরের গোল পাটালি গুড়", name: "Gol Patali Gur (Round Date Jaggery)", img: "images/gur/gol-patali-gur-1.jpg", gallery: ["images/gur/gol-patali-gur-1.jpg", "images/gur/gol-patali-gur-2.jpg", "images/gur/gol-patali-gur-main.jpg"],
-    variants: [["1 kg (২ পিস)", 450]],
-    intro: "গোল চাকতির মতো জমাট খেজুরের পাটালি গুড়, প্রতি কেজিতে ২ পিস। সরাসরি খাওয়া, পিঠা ও মিষ্টান্ন তৈরির জন্য উপযুক্ত।",
-    ingredients: "100% খেজুরের রস থেকে তৈরি পাটালি গুড়" },
   { id: 113, slug: "chorkona-patali-gur", cat: "date-molasses", bn: "ফয়েল পাটালি গুড় (চারকোনা)", name: "Foil Patali Gur (Square Tray)", img: "images/gur/foil-patali-gur-1.jpg", gallery: ["images/gur/foil-patali-gur-1.jpg", "images/gur/foil-patali-gur-2.jpg"],
     variants: [["1 kg", 450]],
     intro: "ফয়েল ট্রেতে জমানো চারকোনা খেজুরের পাটালি গুড়। মসৃণ ও জমাট, কেটে সরাসরি খাওয়া, পিঠা ও পায়েসের জন্য দারুণ।",
@@ -527,6 +523,10 @@ const PRODUCTS = [
     variants: [["1 kg", 650]],
     intro: "ঘন ও ক্রিমি, হালকা বাদামি রঙের নরম খেজুরের গুড়। মুখে দিলেই গলে যায়, রুটি-পিঠার সাথে বা সরাসরি খাওয়ার জন্য সেরা।",
     ingredients: "100% খেজুরের রস থেকে তৈরি চকলেট গুড়" },
+  { id: 108, slug: "patali-gur", cat: "date-molasses", bn: "খেজুরের গোল পাটালি গুড়", name: "Gol Patali Gur (Round Date Jaggery)", img: "images/gur/gol-patali-gur-1.jpg", gallery: ["images/gur/gol-patali-gur-1.jpg", "images/gur/gol-patali-gur-2.jpg", "images/gur/gol-patali-gur-main.jpg"],
+    variants: [["1 kg (২ পিস)", 450]],
+    intro: "গোল চাকতির মতো জমাট খেজুরের পাটালি গুড়, প্রতি কেজিতে ২ পিস। সরাসরি খাওয়া, পিঠা ও মিষ্টান্ন তৈরির জন্য উপযুক্ত।",
+    ingredients: "100% খেজুরের রস থেকে তৈরি পাটালি গুড়" },
 ];
 
 // Categories switched off for now: the category and all its products are hidden everywhere.
