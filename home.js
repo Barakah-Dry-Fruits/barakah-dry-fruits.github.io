@@ -18,7 +18,7 @@ const MORE_PICKS = [
 ];
 
 // date molasses (khejur gur) pinned to the front: the three single products, then the 3 kg combo
-const PINNED = ["nolen-jhola-gur", "danadar-gur", "patali-gur", "date-molasses-combo"];
+const PINNED = ["nolen-jhola-gur", "danadar-gur", "patali-gur", "chorkona-patali-gur", "chocolate-gur", "date-molasses-combo"];
 
 function renderProducts() {
   const pinned = PINNED.map(productBySlug).filter(Boolean);

@@ -27,7 +27,9 @@ $("#weightChips").innerHTML = weights.map(w => `<button type="button" class="chi
   || `<span class="muted">—</span>`;
 
 const prices = base.flatMap(p => p.variants.map(v => v[1]));
-const lo = prices.length ? Math.min(...prices) : 0, hi = prices.length ? Math.max(...prices) : 0;
+const lo = prices.length ? Math.min(...prices) : 0, rawHi = prices.length ? Math.max(...prices) : 0;
+// the slider moves in steps of 10 from lo, so round the top up or the dearest product can fall outside it
+const hi = lo + Math.ceil((rawHi - lo) / 10) * 10;
 const minEl = $("#priceMin"), maxEl = $("#priceMax");
 for (const el of [minEl, maxEl]) { el.min = lo; el.max = hi; el.step = 10; }
 minEl.value = lo; maxEl.value = hi;
