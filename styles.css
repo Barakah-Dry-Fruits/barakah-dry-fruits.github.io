@@ -1065,5 +1065,5 @@ img.sp-avatar { object-fit: cover; background: var(--gold-tint); }
 .hs-copy--gur .hs-sub { color: #0e240b; font-weight: 700; }
 .hs-copy--gur .hs-price { color: #3a2210; }
 .hs-copy--gur .hs-price b { color: #0e240b; text-shadow: none; }
-.hs-copy--gur .hs-btn { background: #0e240b; color: var(--gold); }
+.hs-copy--gur .hs-btn, .hs-slide--gur:hover .hs-copy--gur .hs-btn { background: var(--gold); color: #0e240b; }
 @container (max-width: 560px) { .hs-slide--gur .hs-copy--left { left: 4%; right: 50%; } }
