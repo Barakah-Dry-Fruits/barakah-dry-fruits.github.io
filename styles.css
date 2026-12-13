@@ -1059,3 +1059,11 @@ img.sp-avatar { object-fit: cover; background: var(--gold-tint); }
 .hs-slide--gur::after { background: linear-gradient(90deg, rgba(28,14,4,.7) 0%, rgba(28,14,4,.45) 22%, rgba(28,14,4,0) 34%) !important; }
 @container (max-width: 560px) { .hs-slide--gur .hs-copy--left { right: 64%; left: 3%; } }
 @container (max-width: 560px) { .hs-slide--gur .hs-off { display: none; } }
+/* gur slide (basket on misty palm grove): dark text on the light left side */
+.hs-slide--gur .hs-copy--left { left: 5%; right: 54%; }
+.hs-copy--gur h2 { color: #5a1c06; text-shadow: 0 1px 0 rgba(255,245,220,.8); }
+.hs-copy--gur .hs-sub { color: #0e240b; font-weight: 700; }
+.hs-copy--gur .hs-price { color: #3a2210; }
+.hs-copy--gur .hs-price b { color: #0e240b; text-shadow: none; }
+.hs-copy--gur .hs-btn { background: #0e240b; color: var(--gold); }
+@container (max-width: 560px) { .hs-slide--gur .hs-copy--left { left: 4%; right: 50%; } }
