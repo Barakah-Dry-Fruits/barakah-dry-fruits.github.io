@@ -865,7 +865,7 @@ img.sp-avatar { object-fit: cover; background: var(--gold-tint); }
 .hs-dots button[aria-selected="true"]::before { background: #fff; }
 /* top menu: English + (Bangla), tighter so all 9 fit */
 .cat-scroll { gap: 18px; }
-.cat-scroll a { font-size: 13.5px; }
+.cat-scroll a { font-size: 13px; }
 .cat-scroll a .bn { font-family: var(--font-head); font-weight: 500; opacity: .85; }
 @media (max-width: 1360px) { .cat-scroll { gap: 14px; } .cat-scroll a { font-size: 13px; } }
 @media (max-width: 1200px) { .cat-scroll a .bn { display: none; } }
@@ -1067,3 +1067,11 @@ img.sp-avatar { object-fit: cover; background: var(--gold-tint); }
 .hs-copy--gur .hs-price b { color: #0e240b; text-shadow: none; }
 .hs-copy--gur .hs-btn, .hs-slide--gur:hover .hs-copy--gur .hs-btn { background: var(--gold); color: #0e240b; }
 @container (max-width: 560px) { .hs-slide--gur .hs-copy--left { left: 4%; right: 50%; } }
+
+/* 9 categories (Gift Items added): tighter nav, 9-across tiles on desktop, 3x3 below */
+.cat-scroll { gap: 11px; }
+.cat-scroll a { font-size: 13px; }
+.cat-tiles { grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 14px; }
+.cat-tile-name { font-size: 15px; }
+@media (max-width: 1023px) { .cat-tiles { grid-template-columns: repeat(3, minmax(0, 170px)); justify-content: center; gap: 22px 18px; } .cat-tile-name { font-size: 17px; } }
+@media (max-width: 640px) { .cat-tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 12px; } .cat-tile-name { font-size: 15px; } }
